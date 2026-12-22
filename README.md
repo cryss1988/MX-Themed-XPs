@@ -2,6 +2,16 @@
 
 A Windows XP Royale look for MX Linux KDE (Plasma 6).
 
+![Preview](docs/preview.png)
+
+*Top: screenshot by the WinXPconcept author. Your colours will be Royale's deeper navy. Bottom: the XP icons in this repo.*
+
+## Before you start
+
+- You need **MX Linux KDE** with Plasma 6.
+- Take a snapshot with **MX Snapshot**, so you can go back if anything goes wrong.
+- Open a terminal (Konsole).
+
 ## Install
 
 ```bash
@@ -28,6 +38,13 @@ bash install.sh icons
 | `pack` | Optional: XP sounds and wallpapers from the WinXP pack in your Downloads |
 | `apply` | Switches it all on |
 | `undo` | Back to the normal MX look |
+
+## If something doesn't look right
+
+- **Panel or Start menu still looks normal:** open System Settings > Colours & Themes > Plasma Style and pick *WinXPconcept*.
+- **Buttons still look normal:** open *Kvantum Manager*, choose *WinXPconcept* under Change/Delete Theme, and click Use this theme.
+- **A step prints a yellow warning:** it tells you what to pick by hand in System Settings.
+- **Don't like it:** run `bash install.sh undo`, then log out and back in.
 
 ## XP sounds and wallpapers (optional)
 
